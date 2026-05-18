@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AdminPanel Automation Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="AdminPanel Functional Tests">
+        <classes>
+            <class name="tests.FormTest"/>
+            <class name="tests.TableTest"/>
+            <class name="tests.AlertTest"/>
+            <class name="tests.DynamicTest"/>
+            <class name="tests.FrameTest"/>
+        </classes>
+    </test>
+
+</suite>
